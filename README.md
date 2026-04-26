@@ -1,5 +1,5 @@
 # patent-values
-These data provide estimated patent values, as in our published paper, Stoffman, N., Woeppel, M., and Yavuz, M.D. 2022. Small Innovators: No Risk, No Return. Journal of Accounting and Economics. The data in our paper span 1976 through 2019. The below data span 1926 through 2024.
+These data provide estimated patent values, as in our published paper, Stoffman, N., Woeppel, M., and Yavuz, M.D. 2022. Small Innovators: No Risk, No Return. Journal of Accounting and Economics. The data in our paper span 1976 through 2019. The below data span 1926 through 2025.
 
 If you use these data, please cite our paper as the data source.
 
